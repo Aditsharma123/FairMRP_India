@@ -1,0 +1,6 @@
+{
+  "name": "FairMRP India — MRP Overcharge & Consumer Complaint Helper",
+  "description": "Spot illegal MRP overcharging, tampered price stickers, and hidden cooling fees in India from product label and shop bill photos, and draft a ready-to-send National Consumer Helpline complaint.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

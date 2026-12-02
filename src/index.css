@@ -1,0 +1,252 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", sans-serif;
+    background-color: #080a0f;
+    color: #f6f3ec;
+    scroll-behavior: smooth;
+    color-scheme: dark;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    font-size: 16px;
+    line-height: 1.6;
+    letter-spacing: 0.005em;
+    -webkit-font-smoothing: antialiased;
+    background-color: #080a0f;
+    color: #f6f3ec;
+  }
+
+  .font-mono-num {
+    font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Bespoke Smoked Crystal Glass — Floating Top Bar */
+.glass-topbar {
+  background: linear-gradient(
+    180deg,
+    rgba(24, 29, 40, 0.72) 0%,
+    rgba(13, 16, 24, 0.62) 100%
+  );
+  backdrop-filter: blur(42px) saturate(165%);
+  -webkit-backdrop-filter: blur(42px) saturate(165%);
+  border: 1px solid rgba(255, 248, 232, 0.14);
+  box-shadow:
+    0 20px 44px -14px rgba(0, 0, 0, 0.72),
+    inset 0 1px 0 rgba(255, 248, 232, 0.22),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.45);
+}
+
+/* Bespoke Smoked Crystal Glass — Primary Surface */
+.glass-surface {
+  position: relative;
+  background: linear-gradient(
+    150deg,
+    rgba(26, 31, 44, 0.64) 0%,
+    rgba(14, 17, 25, 0.56) 55%,
+    rgba(20, 25, 36, 0.62) 100%
+  );
+  backdrop-filter: blur(42px) saturate(160%);
+  -webkit-backdrop-filter: blur(42px) saturate(160%);
+  border: 1px solid rgba(255, 248, 232, 0.13);
+  box-shadow:
+    0 28px 60px -18px rgba(0, 0, 0, 0.75),
+    0 4px 16px -4px rgba(0, 0, 0, 0.45),
+    inset 0 1.25px 0 rgba(255, 248, 232, 0.2),
+    inset 1px 0 0 rgba(255, 248, 232, 0.08),
+    inset 0 -1.5px 2px rgba(0, 0, 0, 0.5);
+}
+
+/* Bespoke Smoked Crystal — Recessed Well / Tile */
+.glass-inset {
+  background: linear-gradient(
+    180deg,
+    rgba(11, 14, 21, 0.64) 0%,
+    rgba(17, 21, 31, 0.52) 100%
+  );
+  backdrop-filter: blur(22px) saturate(140%);
+  -webkit-backdrop-filter: blur(22px) saturate(140%);
+  border: 1px solid rgba(255, 248, 232, 0.1);
+  box-shadow:
+    0 6px 18px -8px rgba(0, 0, 0, 0.55),
+    inset 0 1px 0 rgba(255, 248, 232, 0.1),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.4);
+}
+
+/* Brushed Platinum Smoked Glass Button */
+.glass-button {
+  background: linear-gradient(
+    180deg,
+    rgba(40, 46, 62, 0.68) 0%,
+    rgba(24, 28, 39, 0.64) 100%
+  );
+  backdrop-filter: blur(18px) saturate(150%);
+  -webkit-backdrop-filter: blur(18px) saturate(150%);
+  border: 1px solid rgba(255, 248, 232, 0.16);
+  color: #f6f3ec;
+  box-shadow:
+    0 8px 20px -8px rgba(0, 0, 0, 0.6),
+    inset 0 1px 0 rgba(255, 248, 232, 0.22);
+}
+
+.glass-button:hover {
+  background: linear-gradient(
+    180deg,
+    rgba(52, 59, 78, 0.78) 0%,
+    rgba(31, 36, 50, 0.74) 100%
+  );
+  border-color: rgba(223, 192, 133, 0.38);
+}
+
+/* Bespoke Champagne Gold Primary Action */
+.glass-primary-btn {
+  background: linear-gradient(180deg, #e7cb93 0%, #c8a45f 100%);
+  border: 1px solid rgba(255, 248, 232, 0.55);
+  color: #0b0e14;
+  box-shadow:
+    0 14px 32px -10px rgba(200, 164, 95, 0.42),
+    0 2px 8px rgba(0, 0, 0, 0.4),
+    inset 0 1.5px 0 rgba(255, 252, 244, 0.75);
+}
+
+.glass-primary-btn:hover:not(:disabled) {
+  background: linear-gradient(180deg, #eed6a4 0%, #d4b06b 100%);
+}
+
+/* Obsidian Silk Action Button (Snap Photo / Secondary Dark) */
+.glass-dark-btn {
+  background: linear-gradient(
+    180deg,
+    rgba(246, 243, 236, 0.96) 0%,
+    rgba(226, 220, 208, 0.94) 100%
+  );
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  color: #0b0e14;
+  box-shadow:
+    0 10px 24px -8px rgba(0, 0, 0, 0.55),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+.glass-dark-btn:hover {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 253, 249, 1) 0%,
+    rgba(238, 233, 223, 0.98) 100%
+  );
+}
+
+/* High-Contrast Accessibility Override (Pure Black on Pure White) */
+html[data-high-contrast="true"],
+html[data-high-contrast="true"] body {
+  background: #ffffff !important;
+  color: #000000 !important;
+  color-scheme: light !important;
+}
+
+html[data-high-contrast="true"] .rr-ambient-stage {
+  display: none !important;
+}
+
+html[data-high-contrast="true"] .glass-topbar,
+html[data-high-contrast="true"] .glass-surface,
+html[data-high-contrast="true"] .glass-inset,
+html[data-high-contrast="true"] .glass-button,
+html[data-high-contrast="true"] .hc-surface-box,
+html[data-high-contrast="true"] .hc-segmented-group,
+html[data-high-contrast="true"] .hc-icon-box {
+  background: #ffffff !important;
+  color: #000000 !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  border: 2px solid #000000 !important;
+  box-shadow: none !important;
+}
+
+html[data-high-contrast="true"] .glass-primary-btn,
+html[data-high-contrast="true"] .glass-dark-btn,
+html[data-high-contrast="true"] .hc-segmented-pill {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border: 2px solid #000000 !important;
+  box-shadow: none !important;
+}
+
+html[data-high-contrast="true"] .hc-segmented-btn[aria-pressed="true"] {
+  color: #ffffff !important;
+}
+
+html[data-high-contrast="true"] .hc-segmented-btn[aria-pressed="false"] {
+  color: #000000 !important;
+}
+
+html[data-high-contrast="true"] [role="switch"][aria-checked="false"] {
+  background: #ffffff !important;
+  border: 2px solid #000000 !important;
+}
+
+html[data-high-contrast="true"] [role="switch"][aria-checked="false"] .hc-switch-thumb {
+  background: #000000 !important;
+}
+
+html[data-high-contrast="true"] [role="switch"][aria-checked="true"] {
+  background: #000000 !important;
+  border: 2px solid #000000 !important;
+}
+
+html[data-high-contrast="true"] [role="switch"][aria-checked="true"] .hc-switch-thumb {
+  background: #ffffff !important;
+}
+
+html[data-high-contrast="true"] .hc-text-reset,
+html[data-high-contrast="true"] .hc-surface-box svg {
+  color: #000000 !important;
+}
+
+html[data-high-contrast="true"] select,
+html[data-high-contrast="true"] textarea,
+html[data-high-contrast="true"] input {
+  background: #ffffff !important;
+  color: #000000 !important;
+}
+
+/* Dyslexia-Friendly Reading Spacing */
+html[data-dyslexia="true"] body,
+html[data-dyslexia="true"] input,
+html[data-dyslexia="true"] textarea,
+html[data-dyslexia="true"] select,
+html[data-dyslexia="true"] button {
+  letter-spacing: 0.03em;
+  word-spacing: 0.08em;
+  line-height: 1.75;
+}
+
+/* Reduced Motion Support */
+html[data-reduce-motion="true"] {
+  scroll-behavior: auto;
+}
+
+html[data-reduce-motion="true"] *,
+html[data-reduce-motion="true"] *::before,
+html[data-reduce-motion="true"] *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
